@@ -1,6 +1,6 @@
 # Exploratory Data Analysis w/ SQL: Job Market Analytics
 
-![Project Overview](..\images\1_1_Project1_EDA.png)  
+![Project Overview](../images/1_1_Project1_EDA.png)  
 
 This project analyzes the data engineering job market using real-world job posting data and demonstrates my proficiency in writing analytical SQL, building efficient queries, and extracting actionable insights to support data-driven decision-making.
 
@@ -18,11 +18,11 @@ This project analyzes the data engineering job market using real-world job posti
 
 Project Review: 
 
-1. [Top demanded skills](1_EDA/01_top_demanded_skills.sql) - demand analysis with multi-table joins
+1. [Top demanded skills](01_top_demanded_skills.sql) - demand analysis with multi-table joins
 
-2. [Top paying skills](1_EDA/02_highest_paying_skills.sql) - salary analysis with aggregations 
+2. [Top paying skills](02_highest_paying_skills.sql) - salary analysis with aggregations 
 
-3. [Optimal skills](1_EDA/03_most_optimal_skills.sql) - combined demand/salary optimization query
+3. [Optimal skills](03_most_optimal_skills.sql) - combined demand/salary optimization query
 
 
 ## Problem and Context 
@@ -37,7 +37,7 @@ Professionals analyzing the job market often seek answers to questions such as:
 
 This project analyzes a data warehouse built using a star schema design. The warehouse structure consists of: 
 
-![Data Warehouse](..\images\1_2_Data_Warehouse.png)
+![Data Warehouse](../images/1_2_Data_Warehouse.png)
 
 **Fact Table:** `job_postings_fact` – The primary table containing job posting information, including job titles, locations, salary details, posting dates, and other relevant attributes.
 
@@ -70,9 +70,9 @@ By joining and analyzing data across these related tables, I uncovered insights 
 
 ### Query Structure
 
-1. [Top demanded skills](1_EDA/01_top_demanded_skills.sql) – Identifies the 10 most in-demand skills for remote data engineer positions  
-2. [Top paying skills](1_EDA/02_highest_paying_skills.sql) – Analyzes the 20 highest-paying skills with salary and demand metrics  
-3. [Optimal skills](1_EDA/03_most_optimal_skills.sql) – Calculates an optimal score using natural log of demand combined with median salary to identify the most valuable skills to learn
+1. [Top demanded skills](01_top_demanded_skills.sql) – Identifies the 10 most in-demand skills for remote data engineer positions  
+2. [Top paying skills](02_highest_paying_skills.sql) – Analyzes the 20 highest-paying skills with salary and demand metrics  
+3. [Optimal skills](03_most_optimal_skills.sql) – Calculates an optimal score using natural log of demand combined with median salary to identify the most valuable skills to learn
 
 
 ### Key Insights
