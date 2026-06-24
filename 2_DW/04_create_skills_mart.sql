@@ -1,3 +1,4 @@
+-- STEP 4: Create skills demand mart 
 DROP SCHEMA IF EXISTS skills_mart CASCADE;
 
 CREATE SCHEMA skills_mart;
