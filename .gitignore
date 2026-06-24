@@ -1,3 +1,6 @@
+New/ 
+lessons/ 
+
 #  Local databases
 *.duckdb
 *.duckdb.wal
@@ -31,7 +34,7 @@ target/
 .vscode/
 __pycache__/
 
-# Additiona;
+# Additional
 data/
 course_build.sql
 .cursorrules
